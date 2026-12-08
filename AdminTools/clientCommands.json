@@ -7,5 +7,6 @@
     { "command": "/mprules", "description": "Правила мероприятий" },
     { "command": "/mpprize [text]", "description": "Приз мероприятия" },
     { "command": "/mpwin [0-20] [ID]", "description": "Победитель/ли мероприятия" },
-    { "command": "/adi", "description": "Рандомный победитель часа" }
+    { "command": "/adi", "description": "Рандомный победитель часа" },
+    { "command": "/ch2", "description": "Статистика игрока без CEF интерфейса" }
 ]
