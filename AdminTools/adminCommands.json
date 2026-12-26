@@ -1,4 +1,6 @@
 [
+    { "lvl": "1", "command": "/admduty", "description": "Заступить на админ дежурство" },
+    { "lvl": "1", "command": "/a", "description": "Админ чат" },
     { "lvl": "1", "command": "/1lvl", "description": "Посмотреть игроков с 1 лвл" },
     { "lvl": "1", "command": "/checkmed [ID]", "description": "Посмотреть мед.карту игрока" },
     { "lvl": "1", "command": "/checkpotreb [ID]", "description": "Посмотреть потребности игрока" },
